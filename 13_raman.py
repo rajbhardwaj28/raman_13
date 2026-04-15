@@ -12,8 +12,8 @@ import joblib
 import pandas as pd
 
 # Load model and encoders
-model = joblib.load("13_Jyoti_Raman_model.pkl")
-encoders = joblib.load("label_encoder_13_Jyoti_Raman.pkl")
+model = joblib.load("model.pkl")
+encoders = joblib.load("label_encoder_.pkl")
 
 st.set_page_config(page_title="🌾 Crop Yield Predictor", layout="centered")
 
